@@ -2,7 +2,7 @@
 El documento finalizado no debería contener ninguno de los párrafos de ayuda.
 
 # Especificación de requisitos de software
-**Proyecto: NOMBRE+DEL+PROYECTO**
+**Proyecto: Administracion de comisiones interna**
 
 # 1. Introducción
 > En esta sección se encuentra el texto introductorio sobre el documento de especificación de requisitos de software
